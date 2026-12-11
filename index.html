@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Raghu Kota — Senior Software Engineer | Cloud Networking &amp; Telecom</title>
+<meta name="description" content="Raghu Kota — Technical Leader and Senior Software Engineer with 19+ years in telecom, cloud networking, XDP/eBPF dataplane and distributed systems.">
+<style>
+:root{
+  --bg:#f6f7fb; --surface:#ffffff; --surface-2:#eef1f8; --text:#141a2a; --muted:#5a6478;
+  --accent:#2563eb; --accent-2:#0ea5a4; --accent-soft:#dbe6ff; --border:#e1e5ee;
+  --hero-from:#0f1b3d; --hero-to:#1e3a8a; --hero-text:#f4f7ff; --hero-muted:#c3cdef;
+  --shadow:0 1px 2px rgba(16,24,40,.06),0 8px 24px rgba(16,24,40,.06);
+  --radius:14px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0b0f1a; --surface:#121829; --surface-2:#1a2236; --text:#e6eaf3; --muted:#9aa5bd;
+    --accent:#6ea0ff; --accent-2:#3fd0c9; --accent-soft:#1d2b4d; --border:#253050;
+    --hero-from:#070b16; --hero-to:#14245a; --hero-text:#f4f7ff; --hero-muted:#aab6dc;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.3);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);
+  font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
+  line-height:1.6;font-size:16px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1040px;margin-inline:auto;padding-inline:24px}
+
+/* Nav */
+nav.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--surface) 88%,transparent);
+  backdrop-filter:blur(10px);border-block-end:1px solid var(--border)}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:12px}
+nav.top .brand{font-weight:700;color:var(--text);letter-spacing:.2px}
+nav.top ul{list-style:none;display:flex;flex-wrap:wrap;gap:4px 18px;margin:0;padding:0;font-size:.92rem}
+nav.top ul a{color:var(--muted)}
+nav.top ul a:hover{color:var(--accent);text-decoration:none}
+
+/* Hero */
+header.hero{background:linear-gradient(135deg,var(--hero-from),var(--hero-to));color:var(--hero-text);
+  padding-block:72px 64px;position:relative;overflow:hidden}
+header.hero::after{content:"";position:absolute;inset-inline-end:-120px;inset-block-start:-120px;width:420px;height:420px;
+  border-radius:50%;background:radial-gradient(circle,rgba(110,160,255,.35),transparent 70%)}
+.hero-grid{display:grid;grid-template-columns:auto 1fr;gap:32px;align-items:center;position:relative;z-index:1}
+.avatar{width:120px;height:120px;border-radius:50%;object-fit:cover;object-position:center top;display:grid;place-items:center;font-size:2.6rem;font-weight:700;
+  background:linear-gradient(135deg,#3b82f6,#14b8a6);color:#fff;border:4px solid rgba(255,255,255,.18)}
+.hero h1{margin:0;font-size:clamp(2.2rem,5vw,3.3rem);line-height:1.1;letter-spacing:-.5px}
+.hero .role{margin:.5rem 0 0;font-size:1.15rem;color:var(--hero-muted)}
+.hero .meta{margin:.35rem 0 0;font-size:.98rem;color:var(--hero-muted)}
+.hero .meta a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.hero .contact{display:flex;flex-wrap:wrap;gap:10px;margin-block-start:22px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;font-size:.92rem;
+  background:rgba(255,255,255,.1);color:var(--hero-text);border:1px solid rgba(255,255,255,.18)}
+a.pill:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,300px));gap:14px;margin-block-start:40px;position:relative;z-index:1}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:16px 18px}
+.stat p{margin:0;font-size:1.05rem;font-weight:600;line-height:1.4;color:var(--hero-text)}
+.stat b{font-size:1.25rem}
+.stat span{font-size:.86rem;color:var(--hero-muted)}
+
+/* Sections */
+main section{padding-block:56px 8px;scroll-margin-top:64px}
+h2{font-size:1.55rem;margin:0 0 22px;display:flex;align-items:center;gap:12px}
+h2::before{content:"";width:6px;height:26px;border-radius:3px;background:linear-gradient(var(--accent),var(--accent-2))}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:26px 28px}
+.about p{margin:0 0 14px}
+.about p:last-child{margin:0}
+.lead{font-size:1.08rem}
+.summary{margin:0;padding-inline-start:20px}
+.summary li{margin-block-end:8px}
+.summary li:last-child{margin:0}
+
+/* Timeline */
+.timeline{position:relative;padding-inline-start:28px}
+.timeline::before{content:"";position:absolute;inset-inline-start:7px;inset-block:6px;width:2px;background:var(--border)}
+.job{position:relative;margin-block-end:22px}
+.job::before{content:"";position:absolute;inset-inline-start:-27px;inset-block-start:30px;width:14px;height:14px;border-radius:50%;
+  background:var(--surface);border:3px solid var(--accent)}
+.job-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;align-items:baseline}
+.job h3{margin:0;font-size:1.2rem}
+.job .org{color:var(--accent);font-weight:600}
+.date{font-size:.86rem;color:var(--muted);background:var(--surface-2);padding:3px 10px;border-radius:999px;white-space:nowrap}
+.job ul{margin:14px 0 0;padding-inline-start:20px}
+.job li{margin-block-end:8px}
+.job li strong{color:var(--text)}
+.highlight{margin-block-start:14px;padding:12px 16px;border-radius:10px;background:var(--accent-soft);font-size:.95rem}
+
+
+/* Featured project */
+.project{margin-block-start:16px;padding:18px 20px;border-radius:12px;background:var(--surface-2);border:1px solid var(--border)}
+.project-label{font-size:.75rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--accent-2)}
+.project h4{margin:2px 0 2px;font-size:1.15rem}
+.project-sub{margin:0;color:var(--muted);font-size:.93rem}
+.flow{display:flex;align-items:stretch;gap:8px;margin-block:14px 4px}
+.node{flex:1;display:flex;flex-direction:column;justify-content:center;text-align:center;padding:10px 12px;border-radius:10px;background:var(--surface);border:1px solid var(--border);font-size:.88rem;font-weight:600}
+.node.xdp{flex:1.6;background:var(--accent-soft);border-color:var(--accent)}
+.node.xdp span{font-weight:400;font-size:.82rem;color:var(--muted)}
+.arrow{align-self:center;color:var(--accent);font-size:1.3rem;font-weight:700}
+.sub-h{margin:16px 0 8px;font-size:.8rem;text-transform:uppercase;letter-spacing:.8px;color:var(--muted)}
+.contribs{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.contrib{background:var(--surface);border:1px solid var(--border);border-inline-start:3px solid var(--accent);border-radius:8px;padding:10px 12px}
+.project.compact .contrib{background:var(--surface-2)}
+.contrib h5{margin:0 0 4px;font-size:.92rem}
+.contrib p{margin:0;font-size:.87rem;color:var(--muted);line-height:1.5}
+@media (max-width:720px){.flow{flex-direction:column}.arrow{transform:rotate(90deg)}}
+.project.compact{background:var(--surface);padding:14px 18px}
+.project.compact+.project.compact{margin-block-start:12px}
+.project.compact .sub-h{margin:12px 0 6px}
+@media print{.project{break-inside:avoid}}
+
+/* Skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.skill h3{margin:0 0 10px;font-size:.95rem;text-transform:uppercase;letter-spacing:.8px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:5px 12px;border-radius:999px;background:var(--surface-2);border:1px solid var(--border);font-size:.9rem}
+
+/* Awards */
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.awards{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.awards li{display:flex;gap:12px;align-items:flex-start}
+.awards li::before{content:"★";color:var(--accent-2);font-size:1.05rem;line-height:1.5}
+
+footer{margin-block-start:56px;padding-block:28px;border-block-start:1px solid var(--border);color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+
+@media (max-width:720px){
+  .hero-grid{grid-template-columns:1fr}
+  .avatar{width:88px;height:88px;font-size:2rem}
+  .stats{grid-template-columns:1fr 1fr}
+  nav.top ul{display:none}
+  .card{padding:20px}
+}
+@media print{
+  :root{--bg:#fff;--surface:#fff;--surface-2:#f3f4f6;--text:#000;--muted:#444;--border:#ccc;--accent:#1d4ed8;--accent-soft:#eef2ff}
+  nav.top,header.hero::after{display:none}
+  header.hero{background:#fff;color:#000;padding-block:0 12px}
+  .hero .role,.hero .meta,.stat span,.stat p{color:#222}
+  .pill,.stat{background:#fff;border-color:#ccc;color:#000}
+  .card{box-shadow:none;break-inside:avoid}
+  .job{break-inside:avoid}
+  main section{padding-block:18px 0}
+  body{font-size:12px}
+}
+</style>
+</head>
+<body>
+
+<nav class="top" aria-label="Sections">
+  <div class="wrap">
+    <a class="brand" href="#top">Raghu Kota</a>
+    <ul>
+      <li><a href="#about">Summary</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#awards">Awards</a></li>
+      <li><a href="#experience">Experience</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <img class="avatar" src="data:image/jpeg;base64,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" alt="Photo of Raghu Kota" width="120" height="120">
+      <div>
+        <h1>Raghu Kota</h1>
+        <p class="role">Technical Leader / Senior Software Engineer</p>
+        <p class="meta">🎓 ME, Telecommunications (2005–2007) · Indian Institute of Science (IISc), Bangalore</p>
+        <p class="meta">📄 Publication: <a href="https://ieeexplore.ieee.org/document/4411719" rel="noopener">“A Distributed Approach to Interference Cancellation”</a>, IEEE GLOBECOM 2007</p>
+        <div class="contact">
+          <a class="pill" href="mailto:raghuiisc@gmail.com">✉ raghuiisc@gmail.com</a>
+          <a class="pill" href="tel:+919916384597">☎ +91 99163 84597</a>
+          <a class="pill" href="https://www.linkedin.com/in/raghu-kota-1901134/" rel="noopener">in linkedin.com/in/raghu-kota-1901134</a>
+          <span class="pill">📍 Hyderabad, India</span>
+        </div>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><p>Microsoft · Cisco · Parallel Wireless</p></div>
+      <div class="stat"><p><b>#18</b> All-India rank in GATE</p></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="about">
+    <h2>Professional Summary</h2>
+    <div class="card about">
+      <p class="lead">Builds high-performance, scalable software for cloud networking, dataplane security and telecom, with core expertise in C/C++, Linux systems programming, XDP/eBPF, TCP/IP and distributed systems.</p>
+      <ul class="summary">
+        <li><strong>Design &amp; architecture:</strong> Proposes high-level software designs and writes unit test procedures; owns features end to end from design through coding, integration and delivery.</li>
+        <li><strong>Performance &amp; quality:</strong> System-level performance analysis, debugging and code optimisation; analyses defects and proposes hardening improvements and solutions.</li>
+        <li><strong>Ownership &amp; customer focus:</strong> Takes full ownership of projects, proactively resolving issues and customer escalations.</li>
+        <li><strong>Leadership &amp; mentoring:</strong> Coordinates teams of 3–5 engineers; mentors juniors and brings new team members up to speed quickly.</li>
+        <li><strong>Collaboration &amp; process:</strong> Partners with engineering, test and operations teams across geographies to resolve complex production issues; served as ISO Internal Auditor, leading the team to follow processes effectively.</li>
+        <li><strong>AI-assisted engineering:</strong> Uses GitHub Copilot, ChatGPT and AI agents for design, coding, test generation, debugging and root-cause analysis.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills">
+      <div class="card skill"><h3>Programming</h3><div class="chips"><span class="chip">C</span><span class="chip">C++</span><span class="chip">Python</span><span class="chip">Socket Programming</span><span class="chip">Data Structures &amp; Algorithms</span></div></div>
+      <div class="card skill"><h3>Networking</h3><div class="chips"><span class="chip">TCP/IP</span><span class="chip">UDP</span><span class="chip">IPv4</span><span class="chip">IPv6</span><span class="chip">DNS</span><span class="chip">BGP</span><span class="chip">RTP/RTCP</span><span class="chip">XDP/eBPF</span><span class="chip">NAT/Firewall</span><span class="chip">ALG</span><span class="chip">SYN attack</span></div></div>
+      <div class="card skill"><h3>Cloud &amp; Infra</h3><div class="chips"><span class="chip">Azure</span><span class="chip">Microservices</span><span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">Helm</span><span class="chip">etcd</span><span class="chip">Redis</span><span class="chip">Memcache</span><span class="chip">Google Protobuf</span><span class="chip">YANG</span><span class="chip">YAML</span><span class="chip">CI/CD pipelines</span></div></div>
+      <div class="card skill"><h3>Telecom</h3><div class="chips"><span class="chip">3G (HNBGW)</span><span class="chip">4G (LTE)</span><span class="chip">IMS</span><span class="chip">SIP/ALG</span><span class="chip">GTPC</span><span class="chip">PFCP</span><span class="chip">AKA-MD5 authentication</span><span class="chip">Lawful Intercept</span></div></div>
+      <div class="card skill"><h3>Debugging, Monitoring &amp; Quality</h3><div class="chips"><span class="chip">GDB</span><span class="chip">gprof</span><span class="chip">Valgrind</span><span class="chip">Coverity</span><span class="chip">gcov</span><span class="chip">gtest</span><span class="chip">Packet analysers</span><span class="chip">XDP packet dumps</span><span class="chip">Memory fragmentation</span><span class="chip">Stack overflow</span><span class="chip">Compiler optimisation</span><span class="chip">Monitoring framework</span><span class="chip">Geneva dashboards</span></div></div>
+      <div class="card skill"><h3>OS &amp; AI Tools</h3><div class="chips"><span class="chip">Unix/Linux</span><span class="chip">Windows</span><span class="chip">GitHub Copilot</span><span class="chip">ChatGPT</span><span class="chip">AI agents</span></div></div>
+    </div>
+  </section>
+
+  <section id="awards">
+    <h2>Awards &amp; Accolades</h2>
+    <div class="card">
+      <ul class="awards">
+        <li>Most prestigious CAP Award for performance excellence from Cisco.</li>
+        <li>Star Award for on-time delivery of critical features from Cisco &amp; Starent.</li>
+        <li>Multiple spot bonuses at Microsoft and Parallel Wireless for outstanding project contributions.</li>
+        <li>Peer recognition in Cisco from other business units.</li>
+        <li>Completed Cisco Security Ninja Green Belt.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="timeline">
+
+      <article class="job card">
+        <div class="job-head">
+          <div><h3>Senior Software Engineer</h3><div class="org">Microsoft India Pvt Ltd</div></div>
+          <span class="date">Mar 2022 – Present</span>
+        </div>
+        <div class="project compact">
+          <div class="project-label">Project</div>
+          <h4>DNS DDoS Mitigation with XDP/eBPF</h4>
+          <p class="project-sub"><strong>Goal:</strong> Drop malicious DNS traffic early in the packet path, before it reaches DNS services (Azure Networking).</p>
+          <div class="flow" aria-label="Packet path">
+            <div class="node">Incoming DNS traffic</div>
+            <div class="arrow" aria-hidden="true">→</div>
+            <div class="node xdp"><b>XDP/eBPF filter layer</b><span>Protocol validation · Rate limiting · NXDOMAIN filter</span></div>
+            <div class="arrow" aria-hidden="true">→</div>
+            <div class="node">Clean traffic to DNS services</div>
+          </div>
+          <h5 class="sub-h">My contributions</h5>
+          <div class="contribs">
+            <div class="contrib"><h5>Layered DNS protections</h5><p>Source, destination and FQDN-based rate limiting, NXDOMAIN mitigation and DNS protocol validation, so volumetric floods, NXDOMAIN abuse and malformed queries are each blocked by a purpose-built control.</p></div>
+            <div class="contrib"><h5>Bloom Filter Agent</h5><p>Implemented the agent that builds the Bloom filter map driving NXDOMAIN mitigation in the dataplane.</p></div>
+            <div class="contrib"><h5>Integration &amp; production rollout</h5><p>Led integration and rollout, ensuring reliability, operational readiness and effective dataplane enforcement.</p></div>
+            <div class="contrib"><h5>Daily end-to-end test pipeline</h5><p>Built an automated pipeline that creates the required Azure resources, fetches the latest build, deploys it and validates every mitigation daily.</p></div>
+            <div class="contrib"><h5>Production debugging &amp; RCA</h5><p>Root-cause analysis using XDP packet dumps and packet captures; planned enhancement to use AI agents to analyse captures automatically.</p></div>
+          </div>
+          <h5 class="sub-h">Tech stack</h5>
+          <div class="chips"><span class="chip">C</span><span class="chip">XDP/eBPF programs, dumps &amp; tools</span><span class="chip">Python</span><span class="chip">Linux</span><span class="chip">Azure</span><span class="chip">TCP/IP</span><span class="chip">DNS</span><span class="chip">Bloom filter</span><span class="chip">Rate-limit data structures</span><span class="chip">gtest</span><span class="chip">gcov (code coverage)</span><span class="chip">CI/CD pipelines</span><span class="chip">Monitoring framework</span><span class="chip">Geneva dashboards</span><span class="chip">AI-assisted engineering tools</span></div>
+        </div>
+        <div class="project compact">
+          <div class="project-label">Project</div>
+          <h4>GTPC Agent – Unified Load Balancer Integration</h4>
+          <p class="project-sub"><strong>Goal:</strong> Load-balance GTPC traffic across agent pods while preserving the peer IP and port, enabling ingress path management and peer-restart detection.</p>
+          <h5 class="sub-h">My contributions</h5>
+          <div class="contribs">
+            <div class="contrib"><h5>Design &amp; UDP tunnelling</h5><p>Authored the functional design and implemented UDP tunnelling (IPv4/IPv6-in-IPv4 encapsulation/decapsulation) so GTPC traffic is load-balanced across agent pods.</p></div>
+            <div class="contrib"><h5>Pod-ID management</h5><p>Built etcd-based unique pod-ID allocation and renewal.</p></div>
+            <div class="contrib"><h5>Observability</h5><p>Implemented new tunnel statistics and debug commands.</p></div>
+          </div>
+          <h5 class="sub-h">Tech stack</h5>
+          <div class="chips"><span class="chip">C</span><span class="chip">Microservices</span><span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">etcd</span><span class="chip">TCP/IP</span><span class="chip">IPv4</span><span class="chip">IPv6</span><span class="chip">YAML</span><span class="chip">Helm</span><span class="chip">GTPC protocol</span></div>
+        </div>
+        <div class="project compact">
+          <div class="project-label">Project</div>
+          <h4>PFCP Message Bundling</h4>
+          <p class="project-sub"><strong>Goal:</strong> 3GPP-compliant (TS 29.244 Rel-16) PFCP message bundling on the N4 interface.</p>
+          <h5 class="sub-h">My contributions</h5>
+          <div class="contribs">
+            <div class="contrib"><h5>Bundling engine</h5><p>Designed and implemented message bundling on the N4 interface across the PFCP library, control-plane and user-plane services, packing multiple session messages into a single UDP packet to cut per-message processing overhead.</p></div>
+            <div class="contrib"><h5>Configurable triggers</h5><p>Defined the configuration so that bundling is triggered by timeout, number of PFCP messages or message size.</p></div>
+          </div>
+          <h5 class="sub-h">Tech stack</h5>
+          <div class="chips"><span class="chip">C</span><span class="chip">Microservices</span><span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">PFCP protocol</span><span class="chip">YANG</span><span class="chip">YAML</span><span class="chip">Helm</span></div>
+        </div>
+      </article>
+
+      <article class="job card">
+        <div class="job-head">
+          <div><h3>Technical Lead</h3><div class="org">Parallel Wireless India Pvt. Ltd.</div></div>
+          <span class="date">Jan 2016 – Feb 2022</span>
+        </div>
+        <div class="project compact">
+          <div class="project-label">Project</div>
+          <h4>Distributed HNG – Microservices Redesign</h4>
+          <p class="project-sub"><strong>Goal:</strong> Redesign the product into a microservices-based architecture.</p>
+          <h5 class="sub-h">My contributions</h5>
+          <div class="contribs">
+            <div class="contrib"><h5>Redis evaluation</h5><p>Studied Redis DB as the shared data store for the distributed design.</p></div>
+            <div class="contrib"><h5>Redis client library</h5><p>Developed the client library for interacting with Redis DB, used by all UNITASK processes.</p></div>
+          </div>
+          <h5 class="sub-h">Tech stack</h5>
+          <div class="chips"><span class="chip">C++</span><span class="chip">Redis</span><span class="chip">Docker</span><span class="chip">Kubernetes</span></div>
+        </div>
+        <div class="project compact">
+          <div class="project-label">Project</div>
+          <h4>Home Node B Gateway (HNBGW)</h4>
+          <p class="project-sub"><strong>Goal:</strong> Aggregate traffic from a large number of Home Node Bs (HNBs) into the existing core network over the standard Iu-CS and Iu-PS interfaces.</p>
+          <h5 class="sub-h">My contributions</h5>
+          <div class="contribs">
+            <div class="contrib"><h5>Ramp-up &amp; bug fixes</h5><p>Started on HNBGW bug fixes, building deep knowledge of the codebase and call flows.</p></div>
+            <div class="contrib"><h5>Session recovery</h5><p>Contributed to the recovery feature that restores sessions after a process crash or failure.</p></div>
+            <div class="contrib"><h5>RTP localisation (Optus)</h5><p>Implemented a proprietary Optus feature that keeps RTP traffic local when both callers are on the same HNBGW.</p></div>
+            <div class="contrib"><h5>Redesign, customer issues &amp; deployments</h5><p>Supported code redesign, resolved customer issues and assisted in deployments.</p></div>
+          </div>
+          <h5 class="sub-h">Tech stack</h5>
+          <div class="chips"><span class="chip">C++</span><span class="chip">HNBGW</span><span class="chip">Google Protobuf</span><span class="chip">YANG</span></div>
+        </div>
+      </article>
+
+      <article class="job card">
+        <div class="job-head">
+          <div><h3>Software Engineer, Grade 10</h3><div class="org">Cisco Systems India Pvt. Ltd. (Starent Networks)</div></div>
+          <span class="date">Jul 2007 – Dec 2015</span>
+        </div>
+        <div class="project compact">
+          <div class="project-label">Project</div>
+          <h4>ICSR – Inter-Chassis Session Recovery</h4>
+          <p class="project-sub"><strong>Goal:</strong> Chassis redundancy for the ASR 5000 in active–standby mode: user sessions are fully recovered when the active chassis fails (software/hardware or network failure) by check-pointing session state to the standby over the proprietary SRP interface.</p>
+          <h5 class="sub-h">My contributions</h5>
+          <div class="contribs">
+            <div class="contrib"><h5>Bug fixing &amp; team lead</h5><p>Started on ICSR bug fixes and later led the team in tracking and fixing existing defects.</p></div>
+            <div class="contrib"><h5>VoLTE data outage reduction (Verizon)</h5><p>Redesigned and optimised the ICSR framework, cutting VoLTE data outage during chassis switchover from ~40–60 seconds to under 3 seconds.</p></div>
+            <div class="contrib"><h5>ICSR control outage optimisation (KDDI)</h5><p>Led design and performance work to minimise control-plane outages during switchover, coordinating cross-functional teams and owning execution.</p></div>
+          </div>
+          <h5 class="sub-h">Tech stack</h5>
+          <div class="chips"><span class="chip">C</span><span class="chip">BGP</span><span class="chip">Memory fragmentation</span><span class="chip">Stack overflow</span><span class="chip">Memcache</span><span class="chip">Lists &amp; skip lists</span><span class="chip">GDB</span><span class="chip">gprof</span><span class="chip">Linux</span><span class="chip">Compiler optimisation</span></div>
+        </div>
+        <div class="project compact">
+          <div class="project-label">Project</div>
+          <h4>NAT/Firewall – SIP Application Layer Gateway</h4>
+          <p class="project-sub"><strong>Goal:</strong> NAT and firewall services on the ASR 5000 chassis, including a SIP application-layer gateway.</p>
+          <h5 class="sub-h">My contributions</h5>
+          <div class="contribs">
+            <div class="contrib"><h5>SIP ALG design &amp; development</h5><p>Designed and developed the SIP Application Layer Gateway for NAT/Firewall, supporting both UDP and TCP.</p></div>
+            <div class="contrib"><h5>Session recovery &amp; ICSR</h5><p>Implemented session recovery and ICSR support for SIP ALG; resolved customer-reported, field and load issues on time.</p></div>
+            <div class="contrib"><h5>NAT/Firewall optimisation</h5><p>Analysed and optimised the NAT/Firewall modules for a 4% CPU gain, then integrated NAT with A-ECS optimisations for a further 8% CPU improvement.</p></div>
+          </div>
+          <h5 class="sub-h">Tech stack</h5>
+          <div class="chips"><span class="chip">C</span><span class="chip">Memory fragmentation</span><span class="chip">Stack overflow</span><span class="chip">Memcache</span><span class="chip">Lists &amp; skip lists</span><span class="chip">GDB</span><span class="chip">gprof</span><span class="chip">Linux</span><span class="chip">Compiler optimisation</span><span class="chip">NAT/Firewall</span><span class="chip">SYN attack</span><span class="chip">TCP/IP</span><span class="chip">IPv4</span><span class="chip">ALG</span></div>
+        </div>
+        <div class="project compact">
+          <div class="project-label">Project</div>
+          <h4>IP Multimedia Subsystem (IMS)</h4>
+          <p class="project-sub"><strong>Goal:</strong> IMS core features on the ASR 5000 platform, including subscriber authentication and lawful intercept.</p>
+          <h5 class="sub-h">My contributions</h5>
+          <div class="contribs">
+            <div class="contrib"><h5>AKA-MD5 authentication</h5><p>Implemented AKA-MD5 authentication under the guidance of the team lead.</p></div>
+            <div class="contrib"><h5>Lawful Intercept</h5><p>Worked on Lawful Intercept and implemented the PacketCable and SS8 LI interfaces for the product.</p></div>
+            <div class="contrib"><h5>Performance &amp; deployments</h5><p>Investigated load and performance issues and supported deployments including PDIF for KDDI Japan and WIAG for China Telecom.</p></div>
+          </div>
+          <h5 class="sub-h">Tech stack</h5>
+          <div class="chips"><span class="chip">C</span><span class="chip">Memory fragmentation</span><span class="chip">Stack overflow</span><span class="chip">Memcache</span><span class="chip">Lists &amp; skip lists</span><span class="chip">GDB</span><span class="chip">gprof</span><span class="chip">Linux</span><span class="chip">Compiler optimisation</span><span class="chip">AKA-MD5 authentication</span><span class="chip">Lawful Intercept</span><span class="chip">SIP</span></div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+
+</main>
+
+<footer>
+  <div class="wrap"><span>© 2026 Raghu Kota</span><a href="#top">Back to top ↑</a></div>
+</footer>
+</body>
+</html>
