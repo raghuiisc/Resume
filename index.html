@@ -56,9 +56,9 @@ header.hero::after{content:"";position:absolute;inset-inline-end:-120px;inset-bl
 .pill{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;font-size:.92rem;
   background:rgba(255,255,255,.1);color:var(--hero-text);border:1px solid rgba(255,255,255,.18)}
 a.pill:hover{background:rgba(255,255,255,.2);text-decoration:none}
-.stats{display:grid;grid-template-columns:repeat(2,minmax(0,300px));gap:14px;margin-block-start:40px;position:relative;z-index:1}
+.stats{display:flex;flex-wrap:wrap;gap:14px;margin-block-start:40px;position:relative;z-index:1}
 .stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:16px 18px}
-.stat p{margin:0;font-size:1.05rem;font-weight:600;line-height:1.4;color:var(--hero-text)}
+.stat p{margin:0;font-size:1.05rem;font-weight:600;line-height:1.4;color:var(--hero-text);white-space:nowrap}
 .stat b{font-size:1.25rem}
 .stat span{font-size:.86rem;color:var(--hero-muted)}
 
@@ -130,7 +130,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 @media (max-width:720px){
   .hero-grid{grid-template-columns:1fr}
   .avatar{width:88px;height:88px;font-size:2rem}
-  .stats{grid-template-columns:1fr 1fr}
+  .stat{padding:12px 14px}
+  .stat p{font-size:.85rem}
   nav.top ul{display:none}
   .card{padding:20px}
 }
